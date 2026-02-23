@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+
+@theme {
+  --default-font-family: "Geist", sans-serif;
+}
+
+body {
+  background-color: #09090b;
+}

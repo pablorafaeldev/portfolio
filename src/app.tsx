@@ -1,8 +1,12 @@
-import { Header } from "./components/header"
+import { Aside } from "./components/aside"
+import { Home } from "./pages/home"
 
 function App() {
   return (
-    <Header />
+    <>
+      <Aside />
+      <Home/>
+    </>
   )
 }
 

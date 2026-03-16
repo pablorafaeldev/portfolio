@@ -1,10 +1,12 @@
 @import "tailwindcss";
 
-
 @theme {
   --default-font-family: "Geist", sans-serif;
+  --font-bebas: "Bebas Neue", sans-serif;
+  --section-minus-header: calc(100vh - 56px)
 }
 
-body {
-  background-color: #09090b;
+#root {
+  display: flex;
 }
+
